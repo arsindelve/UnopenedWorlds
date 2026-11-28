@@ -337,7 +337,7 @@ export const collectionPhotography: Record<string, CollectionPhotography> = {
     note: 'Front and back photographs document Michael’s sealed Macintosh copy—including its intact shrink-wrap, the original Infocom Plus presentation, and the package photograph on the reverse. Historical materials remain with the preservation projects that made them available.',
   },
   suspended: {
-    edition: 'Michael’s unsealed Atari copy',
+    edition: 'Michael’s Atari copy',
     photos: [
       { id: 'front', label: 'Front', src: '/collection/suspended-front.jpg', aspectRatio: '4424 / 5360' },
       { id: 'back', label: 'Back', src: '/collection/suspended-back.jpg', aspectRatio: '4424 / 5360' },
@@ -345,7 +345,7 @@ export const collectionPhotography: Record<string, CollectionPhotography> = {
     thumbnail: '/collection/thumbnails/suspended-front.webp',
     archivePage: 'https://gallery.guetech.org/suspended/suspended.html',
     feelies: 'https://gallery.guetech.org/suspended/suspended.html',
-    note: 'Front and back photographs document Michael’s unsealed Atari copy—including the cyan-striped package border, its dramatic cryogenic cover image, and the illustrated contents panel on the reverse. Historical materials remain with the preservation projects that made them available.',
+    note: 'Front and back photographs document Michael’s Atari copy—including the cyan-striped package border, its dramatic cryogenic cover image, and the illustrated contents panel on the reverse. Historical materials remain with the preservation projects that made them available.',
   },
   infidel: {
     edition: 'Michael’s sealed copy',
@@ -572,12 +572,6 @@ export const collectionConditionAssessments: Partial<Record<string, CollectionCo
     modifiers: ['Sealed'],
     note: 'An exceptionally clean sealed copy with only slight signs of age or handling.',
   },
-  suspended: {
-    grade: 'G',
-    label: 'Good',
-    modifiers: ['Unsealed'],
-    note: 'A sound, presentable unsealed copy with visible handling and shelf wear.',
-  },
   infidel: {
     grade: 'F',
     label: 'Fine',
@@ -680,6 +674,7 @@ export const collectionBadges: Partial<Record<string, CollectionBadgeId[]>> = {
   amfv: ['unsealed-copy', 'childhood-favorite', 'finished-as-kid', 'second-sealed-copy'],
   hitchhiker: ['played-as-kid', 'finished-as-kid'],
   trinity: ['played-as-kid', 'unsealed-copy', 'childhood-favorite', 'finished-as-kid', 'second-sealed-copy'],
+  suspended: ['unsealed-copy'],
   starcross: ['second-sealed-copy'],
   seastalker: [],
   moonmist: ['played-as-kid', 'childhood-box', 'finished-as-kid'],

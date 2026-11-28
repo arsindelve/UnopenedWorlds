@@ -53,7 +53,8 @@ export function HomeHero() {
                     The exceptions in my collection
                     are Zork Zero and Beyond Zork, both of which feature limited graphics that enhance rather than
                     compete
-                    with the narrative. These are the thirty-two worlds of Infocom.
+                    with the narrative. These are the thirty-two worlds of Infocom—and with the arrival of a sealed{' '}
+                    <a className="intro-game-link" href="/suspended"><i>Suspended</i></a>, every one of them is unopened.
                 </p>
                 <p className="intro-collection">
                     Not very many games from the 1980s remain as rewarding to play today.

@@ -23,15 +23,13 @@ export function GameExhibit({ slug }: { slug: string }) {
   const game = games[index];
   const photography = collectionPhotography[slug];
   const recordedCondition = collectionConditionAssessments[slug] ?? photography?.condition;
-  // Every collection copy is sealed unless it is Suspended. Make that rule a
-  // display default as well, so future assessments cannot silently omit it.
+  // Every collection copy on the wall is sealed; keep that as a display default
+  // so future assessments cannot silently omit it.
   const condition = recordedCondition && {
     ...recordedCondition,
-    modifiers: slug === 'suspended'
-      ? recordedCondition.modifiers.filter((modifier) => modifier !== 'Sealed')
-      : recordedCondition.modifiers.includes('Sealed')
-        ? recordedCondition.modifiers
-        : ['Sealed', ...recordedCondition.modifiers],
+    modifiers: recordedCondition.modifiers.includes('Sealed')
+      ? recordedCondition.modifiers
+      : ['Sealed', ...recordedCondition.modifiers],
   };
   const badges = collectionBadges[slug] ?? [];
   const photos = photography?.photos ?? [];

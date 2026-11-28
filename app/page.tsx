@@ -19,12 +19,10 @@ export default function Home() {
           </a>
           <div className="collection-tally" aria-label="Collection status">
             <span>
-              <strong>31</strong> sealed
+              <strong>32</strong> sealed
             </span>
             <b />
-            <span>
-              <strong>1</strong> unsealed
-            </span>
+            <span>complete</span>
           </div>
         </div>
       </header>

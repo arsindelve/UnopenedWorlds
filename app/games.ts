@@ -6,7 +6,6 @@ export type Game = {
   author: string;
   image: string;
   tribute: string;
-  unsealed?: boolean;
 };
 
 // GAME PAGE COPY LIVES HERE.
@@ -228,9 +227,8 @@ export const games: Game[] = [
     year: 1983,
     author: 'Michael Berlyn',
     image: 'suspended.jpg',
-    unsealed: true,
     tribute:
-      'Michael Berlyn took a familiar premise—wake up alone to find an automated city failing—and made its central constraint physical: you cannot move. Instead, you inhabit six robots, each perceptually incomplete, each giving you a different way to understand a world coming apart. One sees, one hears, one feels; one can reach somewhere another cannot. The city is a damaged system whose controls nobody left you a manual for, and its strange plastic face package told you before you typed a word that this was going to be a game about cognition. Suspended feels less like commanding a crew than waking up with your senses distributed across the room.',
+      'Michael Berlyn took a familiar premise—wake up alone to find an automated city failing—and made its central constraint physical: you cannot move. Instead, you inhabit six robots, each perceptually incomplete, each giving you a different way to understand a world coming apart. One sees, one hears, one feels; one can reach somewhere another cannot. The city is a damaged system whose controls nobody left you a manual for, and its strange plastic face package told you before you typed a word that this was going to be a game about cognition. Suspended feels less like commanding a crew than waking up with your senses distributed across the room. For this wall, it was also the final piece: the thirty-second sealed box to come home.',
   },
   {
     slug: 'starcross',

@@ -30,8 +30,8 @@ export function CollectionWall() {
           </a>
         </div>
         <p>
-          The real arrangement, lightly curated. Two boxes carry a signal: their
-          worlds can be entered.
+          All thirty-two boxes, sealed—the real arrangement, lightly curated.
+          Two carry a signal: their worlds can be entered.
         </p>
       </div>
       <div className="shadowbox-wall">
@@ -46,9 +46,9 @@ export function CollectionWall() {
               <a
                 id={isLivingWorld ? `game-${game.slug}` : undefined}
                 href={`/${game.slug}`}
-                className={`shadowbox ${game.unsealed ? 'shadowbox--unsealed' : ''} ${isLivingWorld ? 'shadowbox--living' : ''} ${hasCollectionPhotos ? 'shadowbox--photographed' : ''}`}
+                className={`shadowbox ${isLivingWorld ? 'shadowbox--living' : ''} ${hasCollectionPhotos ? 'shadowbox--photographed' : ''}`}
                 key={game.slug}
-                aria-label={`${isLivingWorld ? 'Enter the living exhibit for' : 'Examine'} ${game.title}${game.unsealed ? ', unsealed copy' : ''}${hasCollectionPhotos ? ', collection photographs available' : ''}`}
+                aria-label={`${isLivingWorld ? 'Enter the living exhibit for' : 'Examine'} ${game.title}${hasCollectionPhotos ? ', collection photographs available' : ''}`}
                 style={{ '--index': index } as CSSProperties}
               >
                 <span className="frame-lip">
