@@ -30,8 +30,8 @@ export function CollectionWall() {
           </a>
         </div>
         <p>
-          All thirty-two boxes, sealed—the real arrangement, lightly curated.
-          Two carry a signal: their worlds can be entered.
+          Every box on this wall is sealed. Two are framed in green: their
+          worlds are live and playable.
         </p>
       </div>
       <div className="shadowbox-wall">
@@ -89,8 +89,7 @@ export function CollectionWall() {
       </div>
       <div className="wall-caption">
         <p>
-          <span>i</span> Select any box to bring the world closer. Follow the
-          green signal to enter one.
+          <span>i</span> Select any box to bring the world closer.
         </p>
       </div>
     </section>

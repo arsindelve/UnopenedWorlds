@@ -337,15 +337,17 @@ export const collectionPhotography: Record<string, CollectionPhotography> = {
     note: 'Front and back photographs document Michael’s sealed Macintosh copy—including its intact shrink-wrap, the original Infocom Plus presentation, and the package photograph on the reverse. Historical materials remain with the preservation projects that made them available.',
   },
   suspended: {
-    edition: 'Michael’s Atari copy',
+    edition: 'Michael’s sealed Apple II copy',
     photos: [
-      { id: 'front', label: 'Front', src: '/collection/suspended-front.jpg', aspectRatio: '4424 / 5360' },
-      { id: 'back', label: 'Back', src: '/collection/suspended-back.jpg', aspectRatio: '4424 / 5360' },
+      { id: 'front', label: 'Front', src: '/collection/suspended-front.jpg', aspectRatio: '1641 / 2000' },
+      { id: 'back', label: 'Back', src: '/collection/suspended-back.jpg', aspectRatio: '1635 / 2000' },
     ],
     thumbnail: '/collection/thumbnails/suspended-front.webp',
     archivePage: 'https://gallery.guetech.org/suspended/suspended.html',
     feelies: 'https://gallery.guetech.org/suspended/suspended.html',
-    note: 'Front and back photographs document Michael’s Atari copy—including the cyan-striped package border, its dramatic cryogenic cover image, and the illustrated contents panel on the reverse. Historical materials remain with the preservation projects that made them available.',
+    map: 'https://www.mocagh.org/infocom/suspended-map.jpg',
+    manual: 'https://www.mocagh.org/infocom/suspended-manual.pdf',
+    note: 'Front and back photographs document Michael’s sealed Apple II copy—including the shrink-wrap tension ripples along the cyan-striped border, the 48k 16-sector Apple II platform label on the front, and the 55 Wheeler Street address and ISBN 0-87321-034-4 barcode sticker beneath the wrap on the reverse. Suspended shipped with a schematic of the underground complex, six movable robot tracking pegs, the Official Briefing for the Contra Central Mentality, a Contra Central lottery card, and a congratulatory letter. Historical materials remain with the preservation projects that made them available.',
   },
   infidel: {
     edition: 'Michael’s sealed copy',
@@ -571,6 +573,12 @@ export const collectionConditionAssessments: Partial<Record<string, CollectionCo
     label: 'Near Mint',
     modifiers: ['Sealed'],
     note: 'An exceptionally clean sealed copy with only slight signs of age or handling.',
+  },
+  suspended: {
+    grade: 'VG',
+    label: 'Very Good',
+    modifiers: ['Sealed'],
+    note: 'A well-preserved sealed copy with modest visible wear.',
   },
   infidel: {
     grade: 'F',
